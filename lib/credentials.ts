@@ -1,1 +1,1 @@
-export const CREDENTIAL_HEADER = 'X-Org-Key';
+export const CREDENTIAL_HEADER = 'X-Workspace-Key';
