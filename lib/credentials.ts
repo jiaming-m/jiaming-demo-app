@@ -1,1 +1,1 @@
-export const CREDENTIAL_HEADER = 'X-Session-Key';
+export const CREDENTIAL_HEADER = 'X-Tenant-Key';
