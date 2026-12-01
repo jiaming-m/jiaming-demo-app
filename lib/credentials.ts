@@ -1,1 +1,1 @@
-export const CREDENTIAL_HEADER = 'X-Client-Key';
+export const CREDENTIAL_HEADER = 'X-Auth-Token';
