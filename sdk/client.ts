@@ -1,7 +1,7 @@
 import { CREDENTIAL_HEADER } from '../lib/credentials';
 
 export const CLIENT_TIMEOUT_SECONDS = 45;
-export const CLIENT_MAX_RETRIES = 3;
+export const CLIENT_MAX_RETRIES = 5;
 
 export async function request(path: string, credential: string): Promise<Response> {
   let lastError: unknown;
