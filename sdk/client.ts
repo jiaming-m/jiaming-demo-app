@@ -1,6 +1,6 @@
 export const CLIENT_TIMEOUT_SECONDS = 30;
 export const CLIENT_MAX_RETRIES = 3;
-export const CLIENT_CREDENTIAL_HEADER = 'X-API-Key';
+export const CLIENT_CREDENTIAL_HEADER = 'X-Client-Key';
 
 export async function request(path: string, credential: string): Promise<Response> {
   let lastError: unknown;
