@@ -1,4 +1,4 @@
-export const CLIENT_TIMEOUT_SECONDS = 30;
+export const CLIENT_TIMEOUT_SECONDS = 45;
 export const CLIENT_MAX_RETRIES = 3;
 export const CLIENT_CREDENTIAL_HEADER = 'X-Client-Key';
 
