@@ -1,1 +1,1 @@
-export const CREDENTIAL_HEADER = 'X-Account-Key';
+export const CREDENTIAL_HEADER = 'X-Project-Key';
